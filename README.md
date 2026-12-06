@@ -24,6 +24,7 @@ The objective was to analyze inventory data, identify operational challenges, an
 The project uses a warehouse inventory optimization dataset containing 3,204 records and 23 original columns. It includes product categories, stock levels, reorder points, demand, lead times, warehouse zones, inventory costs, stockout counts, and operational efficiency metrics.
 
 Additional analytical features were created using Python to support inventory status classification, reorder analysis, and stockout risk assessment.
+The project uses the [Logistics Warehouse Dataset](https://www.kaggle.com/datasets/ziya07/logistics-warehouse-dataset/data) from Kaggle, containing 3,204 records and 23 columns.
 
 ## Analysis Highlights
 
