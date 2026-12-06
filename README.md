@@ -72,15 +72,15 @@ The Power BI report contains three pages:
 
 ### Page 1 – Inventory Overview
 
-![Inventory Overview Dashboard](Screenshots/Dashboard_Page_1.png)
+![Inventory Overview Dashboard](Screenshots/page1.png)
 
 ### Page 2 – Stockout Risk & Reorder Analysis
 
-![Stockout Risk & Reorder Analysis Dashboard](Screenshots/Dashboard_Page_2.png)
+![Stockout Risk & Reorder Analysis Dashboard](Screenshots/page2.png)
 
 ### Page 3 – Inventory Cost & Warehouse Efficiency
 
-![Inventory Cost & Warehouse Efficiency Dashboard](Screenshots/Dashboard_Page_3.png)
+![Inventory Cost & Warehouse Efficiency Dashboard](Screenshots/page3.png)
 
 ## Conclusion
 
